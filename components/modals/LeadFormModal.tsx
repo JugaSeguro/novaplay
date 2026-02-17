@@ -34,7 +34,7 @@ const LeadFormModal: React.FC<LeadFormModalProps> = ({ initialPlan = '' }) => {
                 email: formData.email, // Required by Formspree for Reply-To
             };
 
-            const response = await fetch('https://formspree.io/f/mqedbjnv', {
+            const response = await fetch('https://formspree.io/f/mjgernyz', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
